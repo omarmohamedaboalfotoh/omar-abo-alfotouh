@@ -1,0 +1,45 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+    font-weight: 100;
+    text-transform: capitalize  ;
+}
+a:hover{
+    color: green;
+    transform: 0.5s;
+}
+.green{
+    color: green;
+}
+.c{
+    margin: auto;
+    margin-left: 90px;
+}
+
+h4{
+    margin-right    : 90px;
+}
+.n{
+    background-color: rgb(234, 234, 234);
+   
+}
+.oo *{
+    color: white;
+    font-size: 30px;
+
+}
+a{
+    text-decoration: none;
+    
+}
+.oo h3{
+    font-size: 40px;
+}
+.bb:hover{
+    color: black;
+    background-color: white;
+    transition: 0.5s;
+    border-radius: 30%;
+}
